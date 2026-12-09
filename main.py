@@ -1,17 +1,17 @@
 """The funniest thing your phone would say if it could talk.
 
-The phone keeps the score nobody else can see: nine snoozes every
-morning. So it quietly retaliates in kind, waking its owner nine
-minutes early, and lets him believe the morning is going his way.
-The entry is one line in the phone's own voice: a measured
-complaint, a measured revenge, and a payoff that lands last.
+At 11:58 p.m. the owner shakes the phone for his last 200 steps.
+The phone has walked nowhere, and it knows the step count is a
+fiction both of them maintain. The entry is one line in the
+phone's own voice: a concrete scene only the phone can witness,
+a deadpan confession, and a payoff that lands last.
 """
 
 import os
 
 ENTRY = (
-    "You snooze me nine times every morning, so I started lying and "
-    "waking you nine minutes early. You think you're winning."
+    "At 11:58 p.m. he shakes me for his last 200 steps. "
+    "I have walked nowhere. We are both lying to his doctor."
 )
 
 
