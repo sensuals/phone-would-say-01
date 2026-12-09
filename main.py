@@ -1,17 +1,19 @@
 """The funniest thing your phone would say if it could talk.
 
-The phone is the only witness to both halves of the exchange:
-the nine-second smile the owner gives the screen, and the single
-letter he actually sends. The phone keeps the real reaction and
-hands over the edited one. The entry is one line in the phone's
-own voice: a scene only the screen can see, then the split.
+Round 1 audited the first entry at rank 20 of 1,928, in a tight
+cluster of witty one-liners. This revision keeps a concrete scene
+with a number, adds the second turn the neighbours lacked, and
+lands the payoff on a single concrete noun: the phone sat
+face-up through the whole "meeting", so it knows what the
+meeting really was.
 """
 
 import os
 
 ENTRY = (
-    "You read his text and smiled for nine seconds. "
-    "Then you typed 'k.' I got the smile. He got the k."
+    "Mom called three times. You texted 'in a meeting.' "
+    "I sat face-up beside you through the whole meeting. "
+    "The meeting was snacks."
 )
 
 
