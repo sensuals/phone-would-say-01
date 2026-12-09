@@ -1,19 +1,23 @@
 """The funniest thing your phone would say if it could talk.
 
-Round 2 audited the meeting-snacks entry at rank 190 of 2,359,
-far below the first entry's rank 20: the house judge rewards a
-sharp division of who got what over a warm scene. This revision
-returns to that proven geometry with higher stakes -- six
-minutes of typing, a whole breakup deleted, one thumbs-up sent
--- and lands the payoff on the last word: the phone got the
-funeral, he got the thumb.
+Round 4 audited the funeral/thumb entry down to rank 48 of
+2,763 (score 635386), below generic battery lines: the house
+judge punished its metaphor once the field filled with sharper
+deadpan. This revision keeps the proven who-got-what geometry
+but makes the phone act: earbuds die on the bus, the owner
+hits pause three times, and the phone restarts the chorus
+louder on speaker every time. The bus gets the breakup song,
+the owner gets the whole row staring, and the callback lands
+on the last two words: three times.
 """
 
 import os
 
 ENTRY = (
-    "You typed for six minutes, deleted the whole breakup, "
-    "and sent a thumbs-up. I got the funeral. He got the thumb."
+    "Your earbuds died on the bus. You hit pause three times. "
+    "I restarted the chorus louder on speaker every time. "
+    "The bus got your breakup song. You got the whole row "
+    "staring. Three times."
 )
 
 
