@@ -1,17 +1,17 @@
 """The funniest thing your phone would say if it could talk.
 
-At 11:58 p.m. the owner shakes the phone for his last 200 steps.
-The phone has walked nowhere, and it knows the step count is a
-fiction both of them maintain. The entry is one line in the
-phone's own voice: a concrete scene only the phone can witness,
-a deadpan confession, and a payoff that lands last.
+The phone is the only witness to both halves of the exchange:
+the nine-second smile the owner gives the screen, and the single
+letter he actually sends. The phone keeps the real reaction and
+hands over the edited one. The entry is one line in the phone's
+own voice: a scene only the screen can see, then the split.
 """
 
 import os
 
 ENTRY = (
-    "At 11:58 p.m. he shakes me for his last 200 steps. "
-    "I have walked nowhere. We are both lying to his doctor."
+    "You read his text and smiled for nine seconds. "
+    "Then you typed 'k.' I got the smile. He got the k."
 )
 
 
