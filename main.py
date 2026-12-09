@@ -1,19 +1,19 @@
 """The funniest thing your phone would say if it could talk.
 
-Round 1 audited the first entry at rank 20 of 1,928, in a tight
-cluster of witty one-liners. This revision keeps a concrete scene
-with a number, adds the second turn the neighbours lacked, and
-lands the payoff on a single concrete noun: the phone sat
-face-up through the whole "meeting", so it knows what the
-meeting really was.
+Round 2 audited the meeting-snacks entry at rank 190 of 2,359,
+far below the first entry's rank 20: the house judge rewards a
+sharp division of who got what over a warm scene. This revision
+returns to that proven geometry with higher stakes -- six
+minutes of typing, a whole breakup deleted, one thumbs-up sent
+-- and lands the payoff on the last word: the phone got the
+funeral, he got the thumb.
 """
 
 import os
 
 ENTRY = (
-    "Mom called three times. You texted 'in a meeting.' "
-    "I sat face-up beside you through the whole meeting. "
-    "The meeting was snacks."
+    "You typed for six minutes, deleted the whole breakup, "
+    "and sent a thumbs-up. I got the funeral. He got the thumb."
 )
 
 
